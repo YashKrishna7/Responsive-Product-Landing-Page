@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=f, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        .container{
+            margin-top: 100px;
+            margin-left: 600px;
+            border: 2px solid black;
+            border-radius: 3px;
+            padding: 10px;
+            width: 400px;
+        }
+        .button input{
+            border-radius: 100px;
+            padding: 7px 3px;
+            background-color: rgb(88, 21, 21);
+            color: aliceblue;
+        }
+        .button input:hover{
+            background-color: aliceblue;
+            color: black;
+        }
+
+        @media(max-width:1000px){
+            .container{
+                margin-left: 300px;
+            }
+        }
+        @media(max-width:750px){
+            .container{
+                margin-left: 200px;
+            }
+        }
+        @media(max-width:650px){
+            .container{
+                margin-left: 150px;
+            }
+        }
+        @media(max-width:500px){
+            .container{
+                margin-left: 100px;
+            }
+            .form{
+                justify-content: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+            <form action="">
+                <label for="">Name:</label>
+                <input type="text">
+                <br>
+                <label for="">Email:</label>
+                <input type="email">
+                <br>
+                <label for="">Your Message:</label><br>
+                <textarea name="address" id="" rows="5" cols="40"></textarea> <br>
+                <div class="button">
+                    <input type="submit">
+                </div>
+            </form>
+    </div>
+    
+</body>
+</html>
